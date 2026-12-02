@@ -1,6 +1,6 @@
 public class AppTest {
     public static void main (String[] args){
-        int a = 13000;
+        int a = 13;
         int b = 225;
         int sum = a + b;
 
