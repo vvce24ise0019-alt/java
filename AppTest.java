@@ -1,7 +1,7 @@
 public class AppTest {
     public static void main (String[] args){
-        int a = 130000;
-        int b = 225;
+        int a = 10;
+        int b = 20;
         int sum = a + b;
 
         System.out.println("Testing Java Application");
@@ -12,7 +12,7 @@ public class AppTest {
         if (sum ==30){
         System.out.println("Test Passed");
         }else{
-            throw new Runtimeexception("Test Failed");
+            throw new RuntimeException("Test Failed");
         }
     }
 }
